@@ -1,0 +1,5 @@
+$ lake build ZFamily
+✔ [989/991] Built ZFamily.Examples
+✔ [990/991] Built ZFamily
+Build completed successfully.
+exit 0

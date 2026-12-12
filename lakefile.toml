@@ -1,0 +1,11 @@
+name = "zumkellerFamilies"
+version = "1.0.0"
+defaultTargets = ["ZFamily"]
+
+[[require]]
+name = "zumkellerTowers"
+git = "https://github.com/QingCaiA/zumkeller-towers.git"
+rev = "292f68e8caa1d42c0e6a2aecfb0a7aeda193e256"
+
+[[lean_lib]]
+name = "ZFamily"

@@ -1,0 +1,504 @@
+$ lean --version
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+exit 0
+$ lake --version
+Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
+exit 0
+zumkellerTowers 292f68e8caa1d42c0e6a2aecfb0a7aeda193e256
+mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+plausible 77e08eddc486491d7b9e470926b3dbe50319451a
+LeanSearchClient 25078369972d295301f5a1e53c3e5850cf6d9d4c
+importGraph e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b
+proofwidgets c4919189477c3221e6a204008998b0d724f49904
+aesop 5d50b08dedd7d69b3d9b3176e0d58a23af228884
+Qq fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02
+batteries f5d04a9c4973d401c8c92500711518f7c656f034
+Cli 02dbd02bc00ec4916e99b04b2245b30200e200d0
+51 public theorem signatures and axiom lists scheduled
+SHA-256 of proof inputs and drivers (LF)
+55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea lean-toolchain
+9555364904504da23871495b0960d112a9cf1db12477c42943ee92131d7e4c8e lakefile.toml
+8430ed805b51d0f5ef39dc9ecd9ed77777c88974cb68620e279ce50661864815 lake-manifest.json
+7bfa8a0d5cb1ac5f127be191f5427ae262feefd65fc92a3e46c27a08469c0229 verify.py
+86d5f25bf276b6cfbd7b09e1bc85b054a05d0015f3b7820ea615f8a658f5bd87 Audit.lean
+df3ef326b690fed8d0f90cfb98f02e0f45f097eba95afeaa67138d9eb9508d6e Replay.lean
+c5bb4abbb9984c96f4e7f4ae9ac473f02a577066c3e04ef218a047eea1480cb0 ZFamily/Band.lean
+cc818a7be965a6aa521a04a31ca6cc2caf3e1170d2acda1f2bebb6e25e4375c1 ZFamily/Coeff.lean
+0f1abe13fb29999d391164d76102c0da2e2ad99567bad1be4f88d1511ff7ce5e ZFamily/Cubic.lean
+a95c4a1bc0715da56d3a8ffe11bec45fec1990e40f3ecf2e167f2bfe33e96ccf ZFamily/Examples.lean
+9dd11577890bc3c279c7b721cf861ca69b40836cf6aa70b9e257407b4518eca7 ZFamily/Families.lean
+78bb7a8b25d480361f25a8daec3c3c60990218e71bf32f32fb6729aceada4408 ZFamily/Limit.lean
+8166191af9b4b7076c6ebe4a4497f2f48ac7d6cf745e15fcced49e5146035300 ZFamily/Practical.lean
+c02eb5b6e66de3e25a8dd344f9cfd9601124a98f9505ea9b7a8b3b7e76dde13d ZFamily/Structure.lean
+07d6fc2c27bf88bc7f41eb13c46a1e573f3055fc1ce8cfb463f82fdfe89fa711 ZFamily/Threshold.lean
+c9d5be02af8183dffccf5c2112244087218a38e24ac958d2b0f42ad16fda7e60 ZFamily.lean
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZTower/Basic.olean ZTower/Basic.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZTower/Prefix.olean ZTower/Prefix.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZTower/Primes.olean ZTower/Primes.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZTower/PrimeLimit.olean ZTower/PrimeLimit.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZFamily/Practical.olean ZFamily/Practical.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZFamily/Cubic.olean ZFamily/Cubic.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZTower/Blocks.olean ZTower/Blocks.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZTower/Signs.olean ZTower/Signs.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZTower/Transfer.olean ZTower/Transfer.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZTower/Window.olean ZTower/Window.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZTower/Center.olean ZTower/Center.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZFamily/Coeff.olean ZFamily/Coeff.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZFamily/Band.olean ZFamily/Band.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZFamily/Threshold.olean ZFamily/Threshold.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZFamily/Structure.olean ZFamily/Structure.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZFamily/Limit.olean ZFamily/Limit.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZTower/Walk.olean ZTower/Walk.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZTower/Carries.olean ZTower/Carries.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZTower/Spectrum.olean ZTower/Spectrum.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZTower/Reduction.olean ZTower/Reduction.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZTower/Checker.olean ZTower/Checker.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZFamily/Families.olean ZFamily/Families.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZTower/FiveSeven.olean ZTower/FiveSeven.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZFamily/Examples.olean ZFamily/Examples.lean
+exit 0
+$ lean -j1 -DwarningAsError=true -o <fresh>/ZFamily.olean ZFamily.lean
+exit 0
+$ lean -j1 -DwarningAsError=true Audit.lean
+def ZTower.total : Finset ℕ → ℕ :=
+fun s => ∑ x ∈ s, x
+def ZTower.Diff : Finset ℕ → ℤ → Prop :=
+fun s z => ∃ t ⊆ s, ↑(ZTower.total s) - 2 * ↑(ZTower.total t) = z
+def ZTower.layer : Bool → ℕ → Finset ℕ :=
+fun b m => if b = true then m.properDivisors else m.divisors
+def ZTower.Zum : ℕ → Prop :=
+fun m => ZTower.Diff m.divisors 0
+def ZTower.Half : ℕ → Prop :=
+fun m => ZTower.Diff m.properDivisors 0
+def ZTower.QuasiPractical : ℕ → Prop :=
+fun a => ∀ y ≤ ZTower.total a.properDivisors, ∃ s ⊆ a.properDivisors, ZTower.total s = y
+def ZTower.FiveSeven.base : ℕ → ℕ → ℕ :=
+fun a b => 2 * 5 ^ (a + 1) * 7 ^ (b + 1)
+def ZTower.weight : ℕ → ℕ :=
+fun m => ZTower.total m.divisors / ZTower.scale m
+def ZTower.states : ℕ → ℕ → ℕ :=
+fun m p => (ZTower.weight m - 1) / (p - 1) + 1
+def ZTower.checkBase : ℕ → Bool :=
+fun m =>
+  decide (0 ∈ ZTower.excesses m.divisors → 0 ∈ ZTower.excesses m.properDivisors) &&
+    (List.range (ZTower.weight m + 1)).all fun p => decide (Nat.Prime p → ¬p ∣ m → ZTower.checkPrime m p = true)
+def ZFamily.Band : Finset ℕ → ℕ → Prop :=
+fun s R => ∀ (z : ℤ), z.natAbs ≤ R → z % 2 = ↑(ZTower.total s) % 2 → ZTower.Diff s z
+structure ZFamily.Core (a R : ℕ) : Prop
+number of parameters: 2
+fields:
+  ZFamily.Core.pos : 0 < a
+  ZFamily.Core.even : Even a
+  ZFamily.Core.lower : a ≤ R
+  ZFamily.Core.upper : R ≤ ZTower.total a.divisors
+  ZFamily.Core.parity : R % 2 = ZTower.total a.divisors % 2
+  ZFamily.Core.full : ZFamily.Band a.divisors R
+  ZFamily.Core.proper : ZFamily.Band a.properDivisors (R - a)
+constructor:
+  ZFamily.Core.mk {a R : ℕ} (pos : 0 < a) (even : Even a) (lower : a ≤ R) (upper : R ≤ ZTower.total a.divisors)
+    (parity : R % 2 = ZTower.total a.divisors % 2) (full : ZFamily.Band a.divisors R)
+    (proper : ZFamily.Band a.properDivisors (R - a)) : ZFamily.Core a R
+@ZFamily.Band.join : ∀ {s t : Finset ℕ} {p R T : ℕ},
+  ZFamily.Band s R →
+    ZFamily.Band t T →
+      R % 2 = ZTower.total s % 2 →
+        T % 2 = ZTower.total t % 2 →
+          0 < p →
+            p ≤ R + 1 →
+              Disjoint s (Finset.image (fun x => p * x) t) →
+                ZFamily.Band (s ∪ Finset.image (fun x => p * x) t) (R + p * T)
+'ZFamily.Band.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.sigma_extend : ∀ {a p : ℕ},
+  0 < a →
+    Nat.Prime p →
+      ¬p ∣ a → ∀ (k : ℕ), ZTower.total (a * p ^ k).divisors = ZTower.total a.divisors * ZTower.total (p ^ k).divisors
+'ZFamily.sigma_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.Core.proper_parity : ∀ {a R : ℕ}, ZFamily.Core a R → (R - a) % 2 = ZTower.total a.properDivisors % 2
+'ZFamily.Core.proper_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.Core.extend : ∀ {a R p : ℕ},
+  ZFamily.Core a R →
+    Nat.Prime p → ¬p ∣ a → p ≤ R + 1 → ∀ (k : ℕ), ZFamily.Core (a * p ^ k) (R * ZTower.total (p ^ k).divisors)
+'ZFamily.Core.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.total_product : ∀ {a b : ℕ},
+  0 < a → 0 < b → a.Coprime b → ZTower.total (a * b).divisors = ZTower.total a.divisors * ZTower.total b.divisors
+'ZFamily.total_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.diff_product : ∀ {a b : ℕ},
+  0 < a →
+    0 < b →
+      a.Coprime b →
+        ∀ (u : Bool) (z : ℤ),
+          ZTower.Diff (ZTower.layer u (a * b)) z ↔
+            ∃ f,
+              (∀ d ∈ b.divisors, ZTower.Diff (ZTower.layer (if d = b then u else false) a) (f d)) ∧
+                ∑ d ∈ b.divisors, ↑d * f d = z
+'ZFamily.diff_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.sigma_cube_bound : ∀ {a b k : ℕ},
+  0 < a →
+    0 < b →
+      2 ≤ k →
+        (∀ p ∈ b.primeFactors, k + 3 ≤ p) →
+          k * ZTower.total (a * b).divisors ^ 3 ≤ (k + 3 * b.primeFactors.card) * (b * ZTower.total a.divisors) ^ 3
+'ZFamily.sigma_cube_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.maximal_extension : ∀ {a b : ℕ},
+  0 < a →
+    Even a →
+      ZTower.QuasiPractical a →
+        0 < b →
+          ∃ u,
+            0 < u ∧
+              u ∣ b ∧ ZTower.QuasiPractical (a * u) ∧ ∀ p ∈ (b / u).primeFactors, ZTower.total (a * u).divisors + 2 ≤ p
+'ZFamily.maximal_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.practical_limit_cubic : ∀ {a b : ℕ},
+  0 < a →
+    Even a →
+      ZTower.QuasiPractical a →
+        0 < b →
+          ZTower.Zum (a * b) →
+            ¬ZTower.Half (a * b) →
+              19 * ZTower.total a.divisors + 55 < 24 * {p ∈ b.primeFactors | ZTower.total a.divisors + 1 < p}.card
+'ZFamily.practical_limit_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZFamily.fiveSeven_core : ∀ (i j : ℕ),
+  ZFamily.Core (ZTower.FiveSeven.base i j) (ZTower.total (ZTower.FiveSeven.base i j).divisors - 10)
+'ZFamily.fiveSeven_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.fiveSeven_ratio : ∀ {i j : ℕ},
+  Odd i →
+    Odd j →
+      5301 ≤ ZTower.total (ZTower.FiveSeven.base i j).divisors ∧
+        947 * ZTower.total (ZTower.FiveSeven.base i j).divisors ≤
+          1767 * (ZTower.total (ZTower.FiveSeven.base i j).divisors - 10 - ZTower.FiveSeven.base i j)
+'ZFamily.fiveSeven_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.fiveSeven_limit : ∀ {i j b : ℕ},
+  0 < b →
+    (ZTower.FiveSeven.base i j).Coprime b →
+      ZTower.Zum (ZTower.FiveSeven.base i j * b) →
+        ¬ZTower.Half (ZTower.FiveSeven.base i j * b) →
+          Even (i + 1) ∧
+            Even (j + 1) ∧
+              14473685681 * (ZTower.total (ZTower.FiveSeven.base i j).divisors - 11) <
+                  16551253989 * {p ∈ b.primeFactors | ZTower.total (ZTower.FiveSeven.base i j).divisors - 9 < p}.card ∧
+                4626 ≤ {p ∈ b.primeFactors | 5292 < p}.card
+'ZFamily.fiveSeven_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.fiveSeven_safe : ∀ {i j b : ℕ},
+  0 < b →
+    (ZTower.FiveSeven.base i j).Coprime b →
+      {p ∈ b.primeFactors | 5292 < p}.card ≤ 4625 →
+        (ZTower.Zum (ZTower.FiveSeven.base i j * b) ↔ ZTower.Half (ZTower.FiveSeven.base i j * b))
+'ZFamily.fiveSeven_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.fiveSeven_size : ∀ {i j b : ℕ},
+  0 < b →
+    (ZTower.FiveSeven.base i j).Coprime b →
+      ZTower.Zum (ZTower.FiveSeven.base i j * b) →
+        ¬ZTower.Half (ZTower.FiveSeven.base i j * b) → 2450 * 5293 ^ 4626 ≤ ZTower.FiveSeven.base i j * b
+'ZFamily.fiveSeven_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.obstruction140 : ∀ {n : ℕ},
+  0 < n →
+    140 ∣ n →
+      ZTower.Zum n → ¬ZTower.Half n → 4900 ∣ n ∧ 9795 ≤ {p ∈ n.primeFactors | 12370 < p}.card ∧ 4900 * 12371 ^ 9795 ≤ n
+'ZFamily.obstruction140' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.obstruction70 : ∀ {n : ℕ},
+  0 < n →
+    70 ∣ n →
+      ZTower.Zum n → ¬ZTower.Half n → 2450 ∣ n ∧ 4626 ≤ {p ∈ n.primeFactors | 5292 < p}.card ∧ 2450 * 5293 ^ 4626 ≤ n
+'ZFamily.obstruction70' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.safe70 : ∀ {n : ℕ},
+  0 < n →
+    70 ∣ n →
+      ¬2450 ∣ n ∨ {p ∈ n.primeFactors | 5292 < p}.card ≤ 4625 ∨ n < 2450 * 5293 ^ 4626 → (ZTower.Zum n ↔ ZTower.Half n)
+'ZFamily.safe70' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ZFamily.Towers : ℕ → Prop :=
+fun m => ∀ (p : ℕ), Nat.Prime p → ¬p ∣ m → ∀ (k : ℕ), ZTower.Zum (m * p ^ k) → ZTower.Half (m * p ^ k)
+@ZFamily.tower_cutoff : ∀ {a b p k : ℕ},
+  0 < a →
+    Even a →
+      ZTower.QuasiPractical a →
+        0 < b →
+          Nat.Prime p →
+            ZTower.Zum (a * b * p ^ k) →
+              ¬ZTower.Half (a * b * p ^ k) →
+                19 * a + 6 < 12 * b.primeFactors.card ∧
+                  19 * ZTower.total a.divisors + 55 <
+                    24 * ({q ∈ b.primeFactors | ZTower.total a.divisors + 1 < q}.card + 1)
+'ZFamily.tower_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ZFamily.quasiTest : ℕ → Bool :=
+fun a =>
+  (List.range (ZTower.total a.properDivisors + 1)).all fun y =>
+    decide (∃ t ∈ a.properDivisors.powerset, ZTower.total t = y)
+ZFamily.quasiTest_correct : ∀ (a : ℕ), ZFamily.quasiTest a = true ↔ ZTower.QuasiPractical a
+'ZFamily.quasiTest_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ZFamily.checkFamily : ℕ → Bool :=
+fun b =>
+  (List.range b.primeFactors.card).all fun a =>
+    decide
+      (0 < a →
+        Even a →
+          ZFamily.quasiTest a = true →
+            19 * a + 6 < 12 * b.primeFactors.card →
+              19 * ZTower.total a.divisors + 55 <
+                  24 * ({q ∈ b.primeFactors | ZTower.total a.divisors + 1 < q}.card + 1) →
+                ZTower.checkBase (a * b) = true)
+@ZFamily.checkFamily_correct : ∀ {b : ℕ},
+  0 < b → (ZFamily.checkFamily b = true ↔ ∀ (a : ℕ), 0 < a → Even a → ZTower.QuasiPractical a → ZFamily.Towers (a * b))
+'ZFamily.checkFamily_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.band_family_test : ∀ {b d : ℕ},
+  0 < b →
+    0 < d →
+      ((∀ (a R : ℕ), ZFamily.Core a R → a.Coprime b → ZTower.total a.divisors ≤ d * (R - a) → ZFamily.Towers (a * b)) ↔
+        ∀ R ≤ 3 * d ^ 3 * (b.primeFactors.card + 1),
+          ∀ a ≤ R,
+            ZFamily.Core a R →
+              a.Coprime b →
+                ZTower.total a.divisors ≤ d * (R - a) →
+                  (3 * d ^ 2 + 3 * d + 1) * (R - 1) < 3 * d ^ 3 * ({q ∈ b.primeFactors | R + 1 < q}.card + 1) →
+                    ZTower.checkBase (a * b) = true)
+'ZFamily.band_family_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.Core.odd : ∀ {a R b : ℕ},
+  ZFamily.Core a R → 0 < b → a.Coprime b → ¬ZTower.Half (a * b) → Odd (ZTower.total a.divisors)
+'ZFamily.Core.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.Core.mass : ∀ {a R b : ℕ},
+  ZFamily.Core a R →
+    0 < b →
+      a.Coprime b →
+        ZTower.Zum (a * b) →
+          ¬ZTower.Half (a * b) → b * (ZTower.total a.divisors + (R - a)) < ZTower.total (a * b).divisors
+'ZFamily.Core.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.Core.limit : ∀ {a R b U V : ℕ},
+  ZFamily.Core a R →
+    0 < b →
+      a.Coprime b →
+        0 < U →
+          0 < V →
+            V * ZTower.total a.divisors ≤ U * (R - a) →
+              ZTower.Zum (a * b) →
+                ¬ZTower.Half (a * b) →
+                  (3 * U ^ 2 * V + 3 * U * V ^ 2 + V ^ 3) * (R - 1) < 3 * U ^ 3 * {p ∈ b.primeFactors | R + 1 < p}.card
+'ZFamily.Core.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.practical_full : ∀ {a : ℕ},
+  0 < a → Even a → ZTower.QuasiPractical a → ∀ y ≤ ZTower.total a.divisors, ∃ s ⊆ a.divisors, ZTower.total s = y
+'ZFamily.practical_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.practical_extend : ∀ {a b : ℕ},
+  0 < a → Even a → ZTower.QuasiPractical a → 0 < b → b ≤ ZTower.total a.divisors + 1 → ZTower.QuasiPractical (a * b)
+'ZFamily.practical_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.practical_limit : ∀ {a b : ℕ},
+  0 < a →
+    Even a →
+      ZTower.QuasiPractical a →
+        0 < b → ZTower.Zum (a * b) → ¬ZTower.Half (a * b) → 5 * ZTower.total a.divisors < 8 * b.primeFactors.card
+'ZFamily.practical_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ZFamily.envelope : ℕ → ℕ :=
+fun S => {a ∈ Finset.range (S + 1) | 0 < a ∧ Even a ∧ ZTower.QuasiPractical a ∧ ZTower.total a.divisors = S}.sup id
+@ZFamily.le_envelope : ∀ {a : ℕ},
+  0 < a → Even a → ZTower.QuasiPractical a → a ≤ ZFamily.envelope (ZTower.total a.divisors)
+'ZFamily.le_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.envelope_spec : ∀ {S : ℕ},
+  0 < ZFamily.envelope S →
+    Even (ZFamily.envelope S) ∧
+      ZTower.QuasiPractical (ZFamily.envelope S) ∧ ZTower.total (ZFamily.envelope S).divisors = S
+'ZFamily.envelope_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.practical_decomposition : ∀ {n : ℕ},
+  0 < n →
+    Even n →
+      ∃ a b,
+        n = a * b ∧
+          0 < a ∧
+            Even a ∧
+              ZTower.QuasiPractical a ∧ 0 < b ∧ a.Coprime b ∧ ∀ p ∈ b.primeFactors, ZTower.total a.divisors + 2 ≤ p
+'ZFamily.practical_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ZFamily.Candidate : ℕ → ℕ → Prop :=
+fun b S =>
+  Odd S ∧
+    0 < ZFamily.width b ∧
+      ZFamily.width b ≤ S ∧
+        S ≤ 2 * ZFamily.width b - 3 ∧ 19 * S + 55 < 24 * b.primeFactors.card ∧ ∀ p ∈ b.primeFactors, S + 2 ≤ p
+ZFamily.clark_iff : (∀ (n : ℕ), 0 < n → Even n → ZTower.Zum n → ZTower.Half n) ↔
+  ∀ (b : ℕ), 0 < b → ∀ (S : ℕ), ZFamily.Candidate b S → ZFamily.envelope S + ZFamily.peak b S ≤ S
+'ZFamily.clark_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ZFamily.OddBudget : ℕ → ℕ → ℕ → Prop :=
+fun b S T => ∃ f, (∀ d ∈ b.divisors, Odd (f d) ∧ (f d).natAbs ≤ S) ∧ (f b).natAbs ≤ T ∧ ∑ d ∈ b.divisors, ↑d * f d = 0
+@ZFamily.OddBudget.mono : ∀ {b S T U V : ℕ}, ZFamily.OddBudget b S T → S ≤ U → T ≤ V → ZFamily.OddBudget b U V
+'ZFamily.OddBudget.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.core_of_quasi : ∀ {a : ℕ}, 0 < a → Even a → ZTower.QuasiPractical a → ZFamily.Core a (ZTower.total a.divisors)
+'ZFamily.core_of_quasi' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.budget_of_balance : ∀ {a b : ℕ},
+  0 < a →
+    Even a →
+      0 < b →
+        a.Coprime b →
+          ∀ (u : Bool),
+            ZTower.Diff (ZTower.layer u (a * b)) 0 →
+              Even (ZTower.total a.divisors) ∨
+                ZFamily.OddBudget b (ZTower.total a.divisors) (ZTower.total (ZTower.layer u a))
+'ZFamily.budget_of_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.Core.balance : ∀ {a b R : ℕ},
+  ZFamily.Core a R →
+    0 < b →
+      a.Coprime b →
+        ∀ (u : Bool),
+          Even (ZTower.total a.divisors) ∨ ZFamily.OddBudget b R (if u = true then R - a else R) →
+            ZTower.Diff (ZTower.layer u (a * b)) 0
+'ZFamily.Core.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.zum_budget : ∀ {a b : ℕ},
+  0 < a →
+    Even a →
+      ZTower.QuasiPractical a →
+        0 < b →
+          a.Coprime b →
+            (ZTower.Zum (a * b) ↔
+              Even (ZTower.total a.divisors) ∨ ZFamily.OddBudget b (ZTower.total a.divisors) (ZTower.total a.divisors))
+'ZFamily.zum_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.half_budget : ∀ {a b : ℕ},
+  0 < a →
+    Even a →
+      ZTower.QuasiPractical a →
+        0 < b →
+          a.Coprime b →
+            (ZTower.Half (a * b) ↔
+              Even (ZTower.total a.divisors) ∨
+                ZFamily.OddBudget b (ZTower.total a.divisors) (ZTower.total a.divisors - a))
+'ZFamily.half_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ZFamily.width : ℕ → ℕ :=
+fun b => ZFamily.leastOdd✝ fun S => ZFamily.OddBudget b S S
+def ZFamily.peak : ℕ → ℕ → ℕ :=
+fun b S => ZFamily.leastOdd✝ fun T => ZFamily.OddBudget b S T
+@ZFamily.width_spec : ∀ {b : ℕ},
+  0 < ZFamily.width b → Odd (ZFamily.width b) ∧ ZFamily.OddBudget b (ZFamily.width b) (ZFamily.width b)
+'ZFamily.width_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.peak_spec : ∀ {b S : ℕ},
+  0 < ZFamily.peak b S → Odd (ZFamily.peak b S) ∧ ZFamily.OddBudget b S (ZFamily.peak b S)
+'ZFamily.peak_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.width_iff : ∀ {b S : ℕ}, Odd S → (ZFamily.OddBudget b S S ↔ 0 < ZFamily.width b ∧ ZFamily.width b ≤ S)
+'ZFamily.width_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.peak_iff : ∀ {b S T : ℕ}, Odd T → (ZFamily.OddBudget b S T ↔ 0 < ZFamily.peak b S ∧ ZFamily.peak b S ≤ T)
+'ZFamily.peak_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.peak_antitone : ∀ {b S U : ℕ},
+  0 < ZFamily.peak b S → S ≤ U → 0 < ZFamily.peak b U ∧ ZFamily.peak b U ≤ ZFamily.peak b S
+'ZFamily.peak_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.peak_le_width : ∀ {b S : ℕ},
+  0 < ZFamily.width b → ZFamily.width b ≤ S → 0 < ZFamily.peak b S ∧ ZFamily.peak b S ≤ ZFamily.width b
+'ZFamily.peak_le_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.zum_width : ∀ {a b : ℕ},
+  0 < a →
+    Even a →
+      ZTower.QuasiPractical a →
+        0 < b →
+          a.Coprime b →
+            (ZTower.Zum (a * b) ↔
+              Even (ZTower.total a.divisors) ∨ 0 < ZFamily.width b ∧ ZFamily.width b ≤ ZTower.total a.divisors)
+'ZFamily.zum_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.half_peak : ∀ {a b : ℕ},
+  0 < a →
+    Even a →
+      ZTower.QuasiPractical a →
+        0 < b →
+          a.Coprime b →
+            (ZTower.Half (a * b) ↔
+              Even (ZTower.total a.divisors) ∨
+                0 < ZFamily.peak b (ZTower.total a.divisors) ∧
+                  ZFamily.peak b (ZTower.total a.divisors) ≤ ZTower.total a.divisors - a)
+'ZFamily.half_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.Core.width_obstruction : ∀ {a b R : ℕ},
+  ZFamily.Core a R →
+    0 < b →
+      a.Coprime b →
+        ZTower.Zum (a * b) →
+          ¬ZTower.Half (a * b) →
+            Odd (ZTower.total a.divisors) ∧ R - a < ZFamily.width b ∧ ZFamily.width b ≤ ZTower.total a.divisors
+'ZFamily.Core.width_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.counter_window : ∀ {a b : ℕ},
+  0 < a →
+    Even a →
+      ZTower.QuasiPractical a →
+        0 < b →
+          a.Coprime b →
+            ZTower.Zum (a * b) →
+              ¬ZTower.Half (a * b) →
+                let S := ZTower.total a.divisors;
+                Odd S ∧
+                  0 < ZFamily.width b ∧
+                    ZFamily.width b ≤ S ∧
+                      S - a < ZFamily.peak b S ∧
+                        ZFamily.peak b S ≤ ZFamily.width b ∧ S ≤ 2 * ZFamily.peak b S - 3 ∧ S ≤ 2 * ZFamily.width b - 3
+'ZFamily.counter_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.counter_transfer : ∀ {a b c : ℕ},
+  0 < a →
+    Even a →
+      ZTower.QuasiPractical a →
+        0 < b →
+          a.Coprime b →
+            ZTower.Zum (a * b) →
+              ¬ZTower.Half (a * b) →
+                0 < c →
+                  Even c →
+                    ZTower.QuasiPractical c →
+                      c.Coprime b →
+                        Odd (ZTower.total c.divisors) →
+                          ZFamily.width b ≤ ZTower.total c.divisors →
+                            ZTower.total c.divisors ≤ ZTower.total a.divisors →
+                              ZTower.total c.divisors - c ≤ ZTower.total a.divisors - a →
+                                ZTower.Zum (c * b) ∧ ¬ZTower.Half (c * b)
+'ZFamily.counter_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.threshold_test : ∀ {b : ℕ},
+  0 < b →
+    2 * ZFamily.peak b (ZFamily.width b) ≤ ZFamily.width b + 1 →
+      ∀ (a : ℕ), 0 < a → Even a → ZTower.QuasiPractical a → a.Coprime b → ZTower.Zum (a * b) → ZTower.Half (a * b)
+'ZFamily.threshold_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.width_finite : ∀ {b : ℕ},
+  0 < b → (Even (ZTower.total b.divisors) ↔ 0 < ZFamily.width b ∧ ZFamily.width b < ZTower.total b.divisors)
+'ZFamily.width_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ZFamily.width_pos_iff : ∀ {b : ℕ}, 0 < b → (0 < ZFamily.width b ↔ Even (ZTower.total b.divisors))
+'ZFamily.width_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -j1 -DwarningAsError=true --run Replay.lean ZTower.Basic ZTower.Prefix ZTower.Primes ZTower.PrimeLimit ZFamily.Practical ZFamily.Cubic ZTower.Blocks ZTower.Signs ZTower.Transfer ZTower.Window ZTower.Center ZFamily.Coeff ZFamily.Band ZFamily.Threshold ZFamily.Structure ZFamily.Limit ZTower.Walk ZTower.Carries ZTower.Spectrum ZTower.Reduction ZTower.Checker ZFamily.Families ZTower.FiveSeven ZFamily.Examples ZFamily
+Read 9 from ZTower.Basic
+Read 18 from ZTower.Prefix
+Read 13 from ZTower.Primes
+Read 15 from ZTower.PrimeLimit
+Read 17 from ZFamily.Practical
+Read 31 from ZFamily.Cubic
+Read 8 from ZTower.Blocks
+Read 7 from ZTower.Signs
+Read 4 from ZTower.Transfer
+Read 27 from ZTower.Window
+Read 18 from ZTower.Center
+Read 7 from ZFamily.Coeff
+Read 34 from ZFamily.Band
+Read 60 from ZFamily.Threshold
+Read 15 from ZFamily.Structure
+Read 14 from ZFamily.Limit
+Read 9 from ZTower.Walk
+Read 32 from ZTower.Carries
+Read 16 from ZTower.Spectrum
+Read 13 from ZTower.Reduction
+Read 27 from ZTower.Checker
+Read 22 from ZFamily.Families
+Read 84 from ZTower.FiveSeven
+Read 52 from ZFamily.Examples
+Read 0 from ZFamily
+Starting kernel replay from an environment without either library
+Kernel replay and transitive axiom check passed for 552 constants (499 theorem constants)
+Of these ZFamily contributes 252 constants (233 theorem constants)
+Allowed dependencies only: propext, Classical.choice, Quot.sound
+exit 0
+PASS

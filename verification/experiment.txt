@@ -1,0 +1,7 @@
+Finite cross-check only. No experiment is used by the Lean proofs.
+Positive even quasi-practical a <= 80, odd 1 <= b <= 160, gcd(a,b) = 1
+Bases = 24, pairs = 1461
+Pairs with even sigma(a) = 822, odd = 639
+Odd-sigma peak frequencies (0 means infeasible) = {0: 249, 1: 390}
+Direct Z = 1212, direct H = 1212
+Comparisons = 2922, mismatches = 0
